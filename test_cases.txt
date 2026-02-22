@@ -1,0 +1,15 @@
+Test Case 1:
+Input: 95
+Output: A
+
+Test Case 2:
+Input: 85
+Output: B
+
+Test Case 3:
+Input: -10
+Output: Invalid
+
+Test Case 4:
+Input: abc
+Output: Please enter valid number
